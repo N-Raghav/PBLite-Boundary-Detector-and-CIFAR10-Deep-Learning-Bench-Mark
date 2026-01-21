@@ -1,8 +1,10 @@
 # Alohomora
+This repository contains the implementation of the Alohomora vision pipeline, featuring a custom Pb-lite boundary detector using DoG, LM, and Gabor filter banks. It further benchmarks deep learning classifiers—including ResNet, ResNeXt, and DenseNet—on the CIFAR-10 dataset to evaluate performance trade-offs in robotic vision systems.
 
 Course Homework for RBE549 - Computer Vision (Spring 2026)
 
 Master of Science in Robotics Engineering at Worcester Polytechnic Institute
+
 
 ## Prerequisites
 
